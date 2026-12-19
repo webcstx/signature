@@ -1,23 +1,5 @@
 [
   {
-    "name": "paopaoxnzj.xuu8t6.cn",
-    "url": "https://paopaoxnzj.xuu8t6.cn",
-    "icon": "https://icons.duckduckgo.com/ip3/paopaoxnzj.xuu8t6.cn.ico",
-    "slug": "paopaoxnzj-xuu8t6-cn",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 2582,
-    "timeDay": 2388,
-    "timeWeek": 2586,
-    "timeMonth": 2622,
-    "timeYear": 2582,
-    "dailyMinutesDown": {}
-  },
-  {
     "name": "paopao.xuu8t6.cn",
     "url": "https://paopao.xuu8t6.cn",
     "icon": "https://icons.duckduckgo.com/ip3/paopao.xuu8t6.cn.ico",
@@ -28,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 2360,
-    "timeDay": 2087,
-    "timeWeek": 2270,
-    "timeMonth": 2401,
-    "timeYear": 2360,
+    "time": 2401,
+    "timeDay": 3072,
+    "timeWeek": 2605,
+    "timeMonth": 2444,
+    "timeYear": 2401,
     "dailyMinutesDown": {}
   },
   {
@@ -46,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1877,
-    "timeDay": 2349,
-    "timeWeek": 1838,
-    "timeMonth": 1877,
-    "timeYear": 1877,
+    "time": 1883,
+    "timeDay": 2219,
+    "timeWeek": 1906,
+    "timeMonth": 1883,
+    "timeYear": 1883,
     "dailyMinutesDown": {}
   }
 ]
